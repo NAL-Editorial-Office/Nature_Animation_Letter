@@ -11,6 +11,14 @@
 | [新番导视](new-anime-guides/README.md) | 按开播顺序阅读社员的当季新番推荐。 |
 | [新番点评](new-anime-reviews/README.md) | 查阅季度评分与评语、非季番点评和单部作品特辑。 |
 
+## NAL 动漫社微信公众号
+
+公众号每季度推送《新番导视》和《新番点评》，每年末推送各类长篇漫研文章，并不定期推送 ACGN 相关创作。
+
+<p align="center">
+  <img src="assets/wechat-qr.webp" width="200" alt="NAL 动漫社微信公众号二维码">
+</p>
+
 ## 版权与许可
 
 本仓库中由 NAL 动漫社（NAL ACGN Club）持有相关权利或已获得权利人授权的原创作品，采用 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans) 许可。

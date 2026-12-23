@@ -11,6 +11,14 @@ This archive brings together writing from NAL ACGN Club’s official WeChat acco
 | [New Anime Guides](new-anime-guides/README.en.md) | Browse members’ recommendations in premiere order. |
 | [New Anime Reviews](new-anime-reviews/README.en.md) | Explore seasonal reviews, individual ratings and special editions. |
 
+## NAL ACGN Club on WeChat
+
+Our WeChat account publishes *New Anime Guides* and *New Anime Reviews* each quarter, long-form essays on anime and manga at the end of each year, and occasional creative works related to anime, comics, games and novels.
+
+<p align="center">
+  <img src="assets/wechat-qr.webp" width="200" alt="QR code for NAL ACGN Club’s official WeChat account">
+</p>
+
 ## Copyright and license
 
 The [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en) license applies only to original works in this repository for which NAL ACGN Club holds the relevant rights or has obtained permission from the rights holder.
