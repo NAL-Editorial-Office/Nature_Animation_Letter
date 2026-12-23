@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · **English** · [日本語](README.ja.md)
 
-This archive brings together writing from NAL ACGN Club’s official WeChat account and its annual magazine, *Nature Animation Letter*. The club publishes seasonal anime guides and reviews, original works, fan works and essays on anime, comics, games and novels.
+This archive collects writing published in *Nature Animation Letter*, an annual magazine, and on its official WeChat account. It includes seasonal anime guides and reviews, original works, fan works and essays on anime, comics, games and novels.
 
 ## Browse the archive
 
@@ -11,12 +11,12 @@ This archive brings together writing from NAL ACGN Club’s official WeChat acco
 | [New Anime Guides](new-anime-guides/README.en.md) | Browse members’ recommendations in premiere order. |
 | [New Anime Reviews](new-anime-reviews/README.en.md) | Explore seasonal reviews, individual ratings and special editions. |
 
-## NAL ACGN Club on WeChat
+## Nature Animation Letter on WeChat
 
-Our WeChat account publishes *New Anime Guides* and *New Anime Reviews* each quarter, long-form essays on anime and manga at the end of each year, and occasional creative works related to anime, comics, games and novels.
+The magazine’s WeChat account publishes *New Anime Guides* and *New Anime Reviews* each quarter, long-form essays on anime and manga at the end of each year, and occasional creative works related to anime, comics, games and novels.
 
 <p align="center">
-  <img src="assets/wechat-qr.webp" width="200" alt="QR code for NAL ACGN Club’s official WeChat account">
+  <img src="assets/wechat-qr.webp" width="200" alt="QR code for the official WeChat account of Nature Animation Letter">
 </p>
 
 ## Copyright and license

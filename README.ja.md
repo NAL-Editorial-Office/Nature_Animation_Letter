@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · **日本語**
 
-NAL ACGN Club の WeChat 公式アカウントと年刊誌『Nature Animation Letter』に掲載された記事のアーカイブです。新作アニメのガイドやレビューのほか、オリジナル作品、二次創作、アニメ・マンガ・ゲーム・小説に関するエッセイなどを扱っています。
+年刊誌『Nature Animation Letter』と同誌の WeChat 公式アカウントに掲載された記事のアーカイブです。新作アニメのガイドやレビューのほか、オリジナル作品、二次創作、アニメ・マンガ・ゲーム・小説に関するエッセイなどを扱っています。
 
 ## 記事一覧
 
@@ -11,12 +11,12 @@ NAL ACGN Club の WeChat 公式アカウントと年刊誌『Nature Animation Le
 | [新作アニメガイド](new-anime-guides/README.ja.md) | 放送・配信開始日や公開日の順に、部員のおすすめコメントを紹介します。 |
 | [新作アニメレビュー](new-anime-reviews/README.ja.md) | 各クールの採点とレビューに加え、番外編や作品別の特集も読めます。 |
 
-## NAL ACGN Club の WeChat 公式アカウント
+## 『Nature Animation Letter』の WeChat 公式アカウント
 
 毎クール『新作アニメガイド』と『新作アニメレビュー』を、毎年末にはアニメやマンガに関するさまざまな長編評論を配信しています。ACGN 関連の創作作品も不定期に掲載しています。
 
 <p align="center">
-  <img src="assets/wechat-qr.webp" width="200" alt="NAL ACGN Club の WeChat 公式アカウントの QR コード">
+  <img src="assets/wechat-qr.webp" width="200" alt="『Nature Animation Letter』の WeChat 公式アカウントの QR コード">
 </p>
 
 ## 著作権とライセンス

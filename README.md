@@ -2,7 +2,7 @@
 
 **简体中文** · [English](README.en.md) · [日本語](README.ja.md)
 
-本仓库整理 NAL 动漫社微信公众号与年刊《Nature Animation Letter》刊载的新番导视、新番点评、原创作品、同人作品及 ACGN 杂谈。
+本仓库收录年刊《Nature Animation Letter》及其同名微信公众号刊载的新番导视、新番点评、原创作品、同人作品和 ACGN 杂谈。
 
 ## 文章目录
 
@@ -11,12 +11,12 @@
 | [新番导视](new-anime-guides/README.md) | 按开播顺序阅读社员的当季新番推荐。 |
 | [新番点评](new-anime-reviews/README.md) | 查阅季度评分与评语、非季番点评和单部作品特辑。 |
 
-## NAL 动漫社微信公众号
+## 《Nature Animation Letter》微信公众号
 
 公众号每季度推送《新番导视》和《新番点评》，每年末推送各类长篇漫研文章，并不定期推送 ACGN 相关创作。
 
 <p align="center">
-  <img src="assets/wechat-qr.webp" width="200" alt="NAL 动漫社微信公众号二维码">
+  <img src="assets/wechat-qr.webp" width="200" alt="《Nature Animation Letter》微信公众号二维码">
 </p>
 
 ## 版权与许可
