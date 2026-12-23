@@ -2,7 +2,7 @@
 
 > 作者：AutoMattic
 
-![illustration-01](../images/acgn-musings/04/illustration-01.png)
+![illustration-01](image/04/illustration-01.png)
 
 作为动漫社社刊音游区版面的第一期，我自然是要向各位隆重推荐这位传奇同人曲师onoken 了，作为artcore 的开山鼻祖，他的非常多的曲目都是值得反复鉴赏的，也是入坑artcore 的最佳选择。
 
@@ -24,4 +24,4 @@ Last arcaea 独占，是主线第一幕的重要节点，它有两个填词版�
 
 ### 5.Felzione 收录于deemo 和cytus II
 
-![illustration-02](../images/acgn-musings/04/illustration-02.png)
+![illustration-02](image/04/illustration-02.png)

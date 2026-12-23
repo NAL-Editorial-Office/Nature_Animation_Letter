@@ -2,7 +2,7 @@
 
 > 作者：楓原玖叶
 
-![illustration-01](../images/n-world/02/illustration-01.png)
+![illustration-01](image/02/illustration-01.png)
 
 ## 1.
 

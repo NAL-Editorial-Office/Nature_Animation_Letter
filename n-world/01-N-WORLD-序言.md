@@ -2,7 +2,7 @@
 
 > 作者：楓原玖叶
 
-![illustration-01](../images/n-world/01/illustration-01.png)
+![illustration-01](image/01/illustration-01.png)
 
 ## 【神的絮语】
 
@@ -194,7 +194,7 @@
 
 真可笑啊，
 
-![illustration-02](../images/n-world/01/illustration-02.png)
+![illustration-02](image/01/illustration-02.png)
 
 > 绘：楓原玖叶
 
