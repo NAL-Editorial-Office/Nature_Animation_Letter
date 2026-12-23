@@ -1,0 +1,20 @@
+# Nature Animation Letter
+
+[简体中文](README.md) · **English** · [日本語](README.ja.md)
+
+This archive brings together writing from NAL ACGN Club’s official WeChat account and its annual magazine, *Nature Animation Letter*. The club publishes seasonal anime guides and reviews, original works, fan works and essays on anime, comics, games and novels.
+
+## Browse the archive
+
+| Section | Contents |
+| --- | --- |
+| [New Anime Guides](new-anime-guides/README.en.md) | Browse members’ recommendations in premiere order. |
+| [New Anime Reviews](new-anime-reviews/README.en.md) | Explore seasonal reviews, individual ratings and special editions. |
+
+## Copyright and license
+
+The [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en) license applies only to original works in this repository for which NAL ACGN Club holds the relevant rights or has obtained permission from the rights holder.
+
+The license excludes third-party materials such as images, illustrations, screenshots and quotations. It also excludes works for which the club lacks the necessary authorization. The respective rights notices apply.
+
+[Read the license notice](LICENSE.en.md)

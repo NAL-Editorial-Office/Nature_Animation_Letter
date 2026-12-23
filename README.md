@@ -1,2 +1,20 @@
-# Nature_Animation_Letter
+# Nature Animation Letter
+
+**简体中文** · [English](README.en.md) · [日本語](README.ja.md)
+
 本仓库整理 NAL 动漫社微信公众号与年刊《Nature Animation Letter》刊载的新番导视、新番点评、原创作品、同人作品及 ACGN 杂谈。
+
+## 文章目录
+
+| 栏目 | 内容 |
+| --- | --- |
+| [新番导视](new-anime-guides/README.md) | 按开播顺序阅读社员的当季新番推荐。 |
+| [新番点评](new-anime-reviews/README.md) | 查阅季度评分与评语、非季番点评和单部作品特辑。 |
+
+## 版权与许可
+
+本仓库中由 NAL 动漫社（NAL ACGN Club）持有相关权利或已获得权利人授权的原创作品，采用 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans) 许可。
+
+第三方图片、插画、截图、引文等材料，以及未取得相应授权的作品，均不在此许可范围内，仍受各自的权利声明约束。
+
+[查看许可声明](LICENSE.md)
