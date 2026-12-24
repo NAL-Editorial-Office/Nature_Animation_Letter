@@ -196,7 +196,7 @@
 
 ![illustration-02](image/01/illustration-02.png)
 
-> 图1：绘：楓原玖叶
+> 绘：楓原玖叶
 
 杀死艾莉亚的，
 
